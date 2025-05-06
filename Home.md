@@ -1,7 +1,7 @@
 # # # Wiki Introduction for AI-Powered Air Quality Monitoring System:
-Air pollution is a major global health and environmental threat. Locally, air quality directly affects community well-being, so monitoring what we breathe is critical. Traditional monitoring networks use fixed stations equipped with sens
+
 ***
-ors to measure pollutants. For example, particulate matter like 
+Air pollution is a major global health and environmental threat. Locally, air quality directly affects community well-being, so monitoring what we breathe is critical. Traditional monitoring networks use fixed stations equipped with sensors to measure pollutants. For example, particulate matter like 
 •	PM2.5
 •	Ozone
 •	NO₂
