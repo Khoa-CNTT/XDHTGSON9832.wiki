@@ -8,6 +8,7 @@ Air pollution is a major global health and environmental threat. Locally, air qu
 •	SO₂ 
 •	Compute the Air Quality Index (AQI). 
 Data from these systems inform public health advisories and policy decisions. However, large monitoring stations are expensive and few, leaving many areas unmonitored. In response, researchers are developing low-cost Internet of Things (IoT) sensor networks to capture real-time, fine-grained air quality data.
+
 This graduation project at Duy Tan University’s Faculty of Computer Science aims to build an AI-powered air quality monitoring system that leverages these advances. The system will deploy IoT-based sensor nodes to continuously measure local pollutant levels, transmit the data to a central platform, and then apply artificial intelligence (AI) methods to analyze it. In practice, the system is designed to give both current air quality readings and short-term forecasts or alerts. 
 For example, machine learning models can predict trends in the Air Quality Index (AQI) based on recent data, enabling proactive responses to pollution episodes. Ultimately, the project seeks to produce an integrated, user-friendly platform (such as a web or mobile dashboard) where even non-experts can view real-time air quality maps, charts, and health recommendations. The following sections outline the key technologies and significance of this system.
 ## System Architecture and Technologies:
