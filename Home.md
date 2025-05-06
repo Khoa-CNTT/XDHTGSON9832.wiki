@@ -1,4 +1,4 @@
-# # # Wiki Introduction for AI-Powered Air Quality Monitoring System:
+# Wiki Introduction for AI-Powered Air Quality Monitoring System:
 
 ***
 Air pollution is a major global health and environmental threat. Locally, air quality directly affects community well-being, so monitoring what we breathe is critical. Traditional monitoring networks use fixed stations equipped with sensors to measure pollutants. For example, particulate matter like 
@@ -23,7 +23,7 @@ The proposed system combines several modern technologies to achieve its goals. K
 
 •	Data Visualization Interface: A user interface (e.g. a web dashboard or mobile app) will display the processed results in clear visual formats. Charts, maps, and gauges will show live pollutant concentrations, the calculated AQI, and predicted trends over time. This makes complex data understandable at a glance for end users. (For example, other projects use cloud-based dashboards like ThingSpeak or Blynk to present real-time pollution data graphically.) The goal is to empower anyone – from policymakers to ordinary citizens – to view the system’s air quality data without needing technical expertise.
 
-### Significance and Applications:
+## Significance and Applications:
 This AI-powered monitoring system has important practical benefits. By delivering timely, local pollution information, it can help people respond quickly when air quality worsens (for instance, by advising sensitive groups to stay indoors on high-pollution days). The forecasting capability adds further value: knowing that pollution is likely to spike tomorrow enables authorities to take preemptive action (such as reducing traffic or emissions) and issue early warnings. Over time, the data collected can also help identify pollution sources or trends, informing urban planning and regulatory efforts. In effect, an advanced AQM platform like this supports public health and environmental protection goals by turning raw sensor data into actionable insights.
 
 From an academic and technical perspective, the project showcases the use of cutting-edge IoT and AI techniques in an environmental context. It contributes to smart-city initiatives by demonstrating how inexpensive sensor networks and machine learning can achieve more accurate, reliable air quality monitoring than conventional methods. For the student and faculty at Duy Tan University, developing this system provides hands-on experience with embedded systems, cloud computing, and data science – all valuable skills in modern computer science. In summary, the AI-driven Air Quality Monitoring System is designed not only to advance our technical capability, but to produce practical tools that improve air quality awareness and help protect public health.
